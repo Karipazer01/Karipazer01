@@ -6,7 +6,7 @@
 - 🔭 I’m currently working on research projects about ML
 - 🌱 I’m currently learning deeply of Data Science and Artificial Intelligence
 - 👯 I’m looking to collaborate on AI projects
-- 🤔 I’m looking for help with ...
+- 🤔 I’m looking for help with get more experience in IA projects and coding.
 - 💬 Ask me about my prototype of ¨Tomato classification with YOLOv8: Enhancing automated sorting and quality assessment¨
 
 
